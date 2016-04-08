@@ -12,7 +12,7 @@ There are four main infrastructure types that we want to run our tests against:
 * On-prem + S3
 * On-prem + Ceph (local)
 
-We will start with GCE + GCS because we have a lot of free GCE credits.
+We will start with GCE + GCS because we have a lot of free GC credits.
 
 ## Test cases
 
