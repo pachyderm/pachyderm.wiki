@@ -16,6 +16,8 @@ We will start with GCE + GCS because we have a lot of free GC credits.
 
 ## Test cases
 
-### Fruit stand
+### Word Count
+
+Word count is probably the most famous map-reduce workload.
 
 ## Benchmark results
